@@ -1,58 +1,48 @@
 NYT Spelling Bee Daily Results
-Date: 2026-11-28
-Letters: ncoedij
+Date: 2026-11-29
+Letters: pamingl
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: n, c, o, e, d, i, j (required: n)
-Total words: 64
-Pangrams: 1
-
-Pangrams (bolded):
-**conjoined**
-BINGO
+Letters: p, a, m, i, n, g, l (required: p)
+Total words: 54
+Pangrams: 0
 
 Spelling Bee Grid:
-      |  4 |  5 |  6 | 7 | 8 | 9 | 11 | Total
-------+----+----+----+---+---+---+----+------
-C     |  2 |  4 |  3 | 4 | 4 | 2 |  1 |    20
-D     |  3 |  3 |  3 | 0 | 0 | 0 |  0 |     9
-E     |  0 |  1 |  3 | 1 | 1 | 0 |  0 |     6
-I     |  1 |  3 |  3 | 0 | 0 | 2 |  0 |     9
-J     |  2 |  1 |  1 | 0 | 0 | 0 |  0 |     4
-N     |  8 |  2 |  3 | 0 | 0 | 0 |  0 |    13
-O     |  1 |  2 |  0 | 0 | 0 | 0 |  0 |     3
-Total | 17 | 16 | 16 | 5 | 5 | 4 |  1 |    64
+      |  4 | 5 |  6 |  7 | 8 | 9 | Total
+------+----+---+----+----+---+---+------
+A     |  0 | 2 |  1 |  0 | 0 | 1 |     4
+G     |  1 | 0 |  1 |  1 | 0 | 0 |     3
+I     |  0 | 0 |  1 |  0 | 0 | 1 |     2
+L     |  2 | 0 |  0 |  3 | 0 | 0 |     5
+N     |  0 | 0 |  1 |  2 | 0 | 0 |     3
+P     | 11 | 4 |  9 | 11 | 1 | 1 |    37
+Total | 14 | 6 | 13 | 17 | 1 | 3 |    54
 
 By length:
-4 letters (17): coin, cone, dine, dino, done, icon, jinn, join, need, nene, neon, nice, nine, node, none, noon, once
-5 letters (16): codon, condo, coned, conic, dined, djinn, donee, ended, indie, innie, ionic, jinni, niece, nonce, odeon, onion
-6 letters (16): cocoon, coined, conned, denied, djinni, donned, edenic, encode, enjoin, iconic, indeed, iodine, joined, needed, neocon, nodded
-7 letters (5): codeine, concede, condone, conjoin, encoded
-8 letters (5): cocooned, coincide, conceded, condoned, enjoined
-9 letters (4): coincided, conjoined, incidence, innocence
-11 letters (1): coincidence
+4 letters (14): gimp, lamp, limp, pail, pain, pall, palm, palp, pang, papa, pill, pimp, ping, plan
+5 letters (6): apian, aping, pagan, pampa, papal, plain
+6 letters (13): appall, gaping, impala, napalm, paging, palapa, paling, panama, panini, piling, pining, piping, pippin
+7 letters (17): gimping, lapping, limping, lipping, napping, nipping, paginal, paining, palling, panning, papilla, pigging, pilling, pimping, pinging, pinning, planing
+8 letters (1): planning
+9 letters (3): appalling, impinging, pillaging
 
 Alphabetical:
-cocoon       dined      jinn
-cocooned     dino       jinni
-codeine      djinn      join
-codon        djinni     joined
-coin         done       need
-coincide     donee      needed
-coincided    donned     nene
-coincidence  edenic     neocon
-coined       encode     neon
-concede      encoded    nice
-conceded     ended      niece
-condo        enjoin     nine
-condone      enjoined   nodded
-condoned     icon       node
-cone         iconic     nonce
-coned        incidence  none
-conic        indeed     noon
-conjoin      indie      odeon
-conjoined    innie      once
-conned       innocence  onion
-denied       iodine
-dine         ionic
+apian      paginal  papilla
+aping      paging   pigging
+appall     pail     piling
+appalling  pain     pill
+gaping     paining  pillaging
+gimp       palapa   pilling
+gimping    paling   pimp
+impala     pall     pimping
+impinging  palling  ping
+lamp       palm     pinging
+lapping    palp     pining
+limp       pampa    pinning
+limping    panama   piping
+lipping    pang     pippin
+napalm     panini   plain
+napping    panning  plan
+nipping    papa     planing
+pagan      papal    planning

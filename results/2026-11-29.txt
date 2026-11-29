@@ -1,0 +1,48 @@
+NYT Spelling Bee Daily Results
+Date: 2026-11-29
+Letters: pamingl
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: p, a, m, i, n, g, l (required: p)
+Total words: 54
+Pangrams: 0
+
+Spelling Bee Grid:
+      |  4 | 5 |  6 |  7 | 8 | 9 | Total
+------+----+---+----+----+---+---+------
+A     |  0 | 2 |  1 |  0 | 0 | 1 |     4
+G     |  1 | 0 |  1 |  1 | 0 | 0 |     3
+I     |  0 | 0 |  1 |  0 | 0 | 1 |     2
+L     |  2 | 0 |  0 |  3 | 0 | 0 |     5
+N     |  0 | 0 |  1 |  2 | 0 | 0 |     3
+P     | 11 | 4 |  9 | 11 | 1 | 1 |    37
+Total | 14 | 6 | 13 | 17 | 1 | 3 |    54
+
+By length:
+4 letters (14): gimp, lamp, limp, pail, pain, pall, palm, palp, pang, papa, pill, pimp, ping, plan
+5 letters (6): apian, aping, pagan, pampa, papal, plain
+6 letters (13): appall, gaping, impala, napalm, paging, palapa, paling, panama, panini, piling, pining, piping, pippin
+7 letters (17): gimping, lapping, limping, lipping, napping, nipping, paginal, paining, palling, panning, papilla, pigging, pilling, pimping, pinging, pinning, planing
+8 letters (1): planning
+9 letters (3): appalling, impinging, pillaging
+
+Alphabetical:
+apian      paginal  papilla
+aping      paging   pigging
+appall     pail     piling
+appalling  pain     pill
+gaping     paining  pillaging
+gimp       palapa   pilling
+gimping    paling   pimp
+impala     pall     pimping
+impinging  palling  ping
+lamp       palm     pinging
+lapping    palp     pining
+limp       pampa    pinning
+limping    panama   piping
+lipping    pang     pippin
+napalm     panini   plain
+napping    panning  plan
+nipping    papa     planing
+pagan      papal    planning
