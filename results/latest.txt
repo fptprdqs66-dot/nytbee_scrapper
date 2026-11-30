@@ -1,48 +1,51 @@
 NYT Spelling Bee Daily Results
-Date: 2026-11-29
-Letters: pamingl
+Date: 2026-11-30
+Letters: netlopy
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: p, a, m, i, n, g, l (required: p)
-Total words: 54
-Pangrams: 0
+Letters: n, e, t, l, o, p, y (required: n)
+Total words: 51
+Pangrams: 1
+
+Pangrams (bolded):
+**potently**
+BINGO
 
 Spelling Bee Grid:
-      |  4 | 5 |  6 |  7 | 8 | 9 | Total
-------+----+---+----+----+---+---+------
-A     |  0 | 2 |  1 |  0 | 0 | 1 |     4
-G     |  1 | 0 |  1 |  1 | 0 | 0 |     3
-I     |  0 | 0 |  1 |  0 | 0 | 1 |     2
-L     |  2 | 0 |  0 |  3 | 0 | 0 |     5
-N     |  0 | 0 |  1 |  2 | 0 | 0 |     3
-P     | 11 | 4 |  9 | 11 | 1 | 1 |    37
-Total | 14 | 6 | 13 | 17 | 1 | 3 |    54
+      |  4 |  5 | 6 | 7 | 8 | Total
+------+----+----+---+---+---+------
+E     |  0 |  0 | 0 | 1 | 0 |     1
+L     |  3 |  2 | 1 | 0 | 0 |     6
+N     |  7 |  3 | 2 | 0 | 0 |    12
+O     |  3 |  0 | 1 | 0 | 1 |     5
+P     |  5 |  4 | 3 | 2 | 1 |    15
+T     |  5 |  4 | 1 | 0 | 1 |    11
+Y     |  0 |  1 | 0 | 0 | 0 |     1
+Total | 23 | 14 | 8 | 3 | 3 |    51
 
 By length:
-4 letters (14): gimp, lamp, limp, pail, pain, pall, palm, palp, pang, papa, pill, pimp, ping, plan
-5 letters (6): apian, aping, pagan, pampa, papal, plain
-6 letters (13): appall, gaping, impala, napalm, paging, palapa, paling, panama, panini, piling, pining, piping, pippin
-7 letters (17): gimping, lapping, limping, lipping, napping, nipping, paginal, paining, palling, panning, papilla, pigging, pilling, pimping, pinging, pinning, planing
-8 letters (1): planning
-9 letters (3): appalling, impinging, pillaging
+4 letters (23): lent, lone, loon, nene, neon, noel, none, noon, nope, note, only, onto, open, peen, pent, peon, pone, pony, teen, tent, tone, tony, toon
+5 letters (14): lento, loony, netty, nonet, nylon, penne, penny, peony, pylon, teeny, tenet, tenon, tonne, yente
+6 letters (8): lonely, nettle, nettly, openly, plenty, pollen, potent, telnet
+7 letters (3): entente, peloton, pontoon
+8 letters (3): opponent, potently, tentpole
 
 Alphabetical:
-apian      paginal  papilla
-aping      paging   pigging
-appall     pail     piling
-appalling  pain     pill
-gaping     paining  pillaging
-gimp       palapa   pilling
-gimping    paling   pimp
-impala     pall     pimping
-impinging  palling  ping
-lamp       palm     pinging
-lapping    palp     pining
-limp       pampa    pinning
-limping    panama   piping
-lipping    pang     pippin
-napalm     panini   plain
-napping    panning  plan
-nipping    papa     planing
-pagan      papal    planning
+entente  note      pontoon
+lent     nylon     pony
+lento    only      potent
+lone     onto      potently
+lonely   open      pylon
+loon     openly    teen
+loony    opponent  teeny
+nene     peen      telnet
+neon     peloton   tenet
+nettle   penne     tenon
+nettly   penny     tent
+netty    pent      tentpole
+noel     peon      tone
+none     peony     tonne
+nonet    plenty    tony
+noon     pollen    toon
+nope     pone      yente
