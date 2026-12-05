@@ -1,56 +1,54 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-04
-Letters: actorfk
+Date: 2026-12-05
+Letters: obingrz
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: a, c, t, o, r, f, k (required: a)
-Total words: 58
+Letters: o, b, i, n, g, r, z (required: o)
+Total words: 57
 Pangrams: 1
 
 Pangrams (bolded):
-**offtrack**
+**bronzing**
 BINGO
 
 Spelling Bee Grid:
-      |  4 |  5 | 6 | 7 | 8 | 9 | 10 | Total
-------+----+----+---+---+---+---+----+------
-A     |  3 |  4 | 1 | 1 | 0 | 1 |  0 |    10
-C     |  3 |  7 | 1 | 1 | 4 | 0 |  0 |    16
-F     |  4 |  2 | 1 | 0 | 0 | 0 |  0 |     7
-K     |  1 |  1 | 0 | 0 | 0 | 0 |  0 |     2
-O     |  2 |  0 | 1 | 0 | 1 | 0 |  0 |     4
-R     |  3 |  0 | 0 | 2 | 0 | 0 |  1 |     6
-T     |  5 |  4 | 2 | 2 | 0 | 0 |  0 |    13
-Total | 21 | 18 | 6 | 6 | 5 | 1 |  1 |    58
+      |  4 |  5 |  6 | 7 | 8 | 9 | Total
+------+----+----+----+---+---+---+------
+B     |  7 |  4 |  8 | 3 | 1 | 0 |    23
+G     |  3 |  3 |  4 | 2 | 0 | 0 |    12
+I     |  1 |  0 |  1 | 1 | 2 | 0 |     5
+N     |  4 |  0 |  1 | 0 | 0 | 0 |     5
+O     |  1 |  1 |  2 | 1 | 0 | 0 |     5
+R     |  0 |  2 |  2 | 1 | 0 | 1 |     6
+Z     |  0 |  0 |  1 | 0 | 0 | 0 |     1
+Total | 16 | 10 | 19 | 8 | 3 | 1 |    57
 
 By length:
-4 letters (21): afar, afro, arco, cart, coat, coca, fact, fart, fora, frat, kart, okra, orca, rack, raft, roar, tack, taco, tact, taro, tart
-5 letters (18): actor, afoot, aorta, attar, cacao, carat, coact, cocoa, crack, craft, croak, farro, frack, karat, tarot, torta, track, tract
-6 letters (6): attack, carrot, factor, orator, tartar, tattoo
-7 letters (6): attract, coactor, ratatat, rotator, toccata, tractor
-8 letters (5): cataract, coatrack, cockatoo, cofactor, offtrack
-9 letters (1): attractor
-10 letters (1): rotorcraft
+4 letters (16): bong, boob, boon, boor, born, bozo, brio, gong, goon, grog, iron, noir, noob, noon, nori, orzo
+5 letters (10): bingo, boing, bongo, boron, going, gonzo, groin, onion, rigor, robin
+6 letters (19): bobbin, bonbon, boning, bonobo, booboo, booing, boring, borzoi, gibbon, gorgon, goring, gringo, inborn, noggin, oozing, origin, ribbon, robing, zoning
+7 letters (8): bobbing, bogging, boozing, gonging, gorging, ironing, ongoing, robbing
+8 letters (3): bronzing, ignoring, ionizing
+9 letters (1): ribboning
 
 Alphabetical:
-actor      cockatoo  raft
-afar       cocoa     ratatat
-afoot      cofactor  roar
-afro       crack     rotator
-aorta      craft     rotorcraft
-arco       croak     tack
-attack     fact      taco
-attar      factor    tact
-attract    farro     taro
-attractor  fart      tarot
-cacao      fora      tart
-carat      frack     tartar
-carrot     frat      tattoo
-cart       karat     toccata
-cataract   kart      torta
-coact      offtrack  track
-coactor    okra      tract
-coat       orator    tractor
-coatrack   orca
-coca       rack
+bingo    borzoi    iron
+bobbin   bozo      ironing
+bobbing  brio      noggin
+bogging  bronzing  noir
+boing    gibbon    noob
+bonbon   going     noon
+bong     gong      nori
+bongo    gonging   ongoing
+boning   gonzo     onion
+bonobo   goon      oozing
+boob     gorging   origin
+booboo   gorgon    orzo
+booing   goring    ribbon
+boon     gringo    ribboning
+boor     grog      rigor
+boozing  groin     robbing
+boring   ignoring  robin
+born     inborn    robing
+boron    ionizing  zoning
