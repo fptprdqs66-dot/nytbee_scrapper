@@ -1,54 +1,42 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-05
-Letters: obingrz
+Date: 2026-12-06
+Letters: uamordp
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: o, b, i, n, g, r, z (required: o)
-Total words: 57
+Letters: u, a, m, o, r, d, p (required: u)
+Total words: 26
 Pangrams: 1
 
 Pangrams (bolded):
-**bronzing**
-BINGO
+**pompadour**
 
 Spelling Bee Grid:
-      |  4 |  5 |  6 | 7 | 8 | 9 | Total
-------+----+----+----+---+---+---+------
-B     |  7 |  4 |  8 | 3 | 1 | 0 |    23
-G     |  3 |  3 |  4 | 2 | 0 | 0 |    12
-I     |  1 |  0 |  1 | 1 | 2 | 0 |     5
-N     |  4 |  0 |  1 | 0 | 0 | 0 |     5
-O     |  1 |  1 |  2 | 1 | 0 | 0 |     5
-R     |  0 |  2 |  2 | 1 | 0 | 1 |     6
-Z     |  0 |  0 |  1 | 0 | 0 | 0 |     1
-Total | 16 | 10 | 19 | 8 | 3 | 1 |    57
+      |  4 | 5 | 6 | 7 | 8 | 9 | Total
+------+----+---+---+---+---+---+------
+A     |  2 | 1 | 1 | 0 | 0 | 0 |     4
+D     |  4 | 1 | 1 | 0 | 0 | 0 |     6
+M     |  0 | 0 | 3 | 1 | 0 | 0 |     4
+P     |  5 | 1 | 0 | 0 | 1 | 1 |     8
+R     |  1 | 1 | 0 | 0 | 0 | 0 |     2
+U     |  1 | 0 | 1 | 0 | 0 | 0 |     2
+Total | 13 | 4 | 6 | 1 | 1 | 1 |    26
 
 By length:
-4 letters (16): bong, boob, boon, boor, born, bozo, brio, gong, goon, grog, iron, noir, noob, noon, nori, orzo
-5 letters (10): bingo, boing, bongo, boron, going, gonzo, groin, onion, rigor, robin
-6 letters (19): bobbin, bonbon, boning, bonobo, booboo, booing, boring, borzoi, gibbon, gorgon, goring, gringo, inborn, noggin, oozing, origin, ribbon, robing, zoning
-7 letters (8): bobbing, bogging, boozing, gonging, gorging, ironing, ongoing, robbing
-8 letters (3): bronzing, ignoring, ionizing
-9 letters (1): ribboning
+4 letters (13): arum, aura, dour, drum, duad, dump, pour, puma, pump, pupa, purr, rump, updo
+5 letters (4): amour, durum, proud, rumor
+6 letters (6): aurora, dumdum, maraud, murmur, muumuu, uproar
+7 letters (1): mudroom
+8 letters (1): paramour
+9 letters (1): pompadour
 
 Alphabetical:
-bingo    borzoi    iron
-bobbin   bozo      ironing
-bobbing  brio      noggin
-bogging  bronzing  noir
-boing    gibbon    noob
-bonbon   going     noon
-bong     gong      nori
-bongo    gonging   ongoing
-boning   gonzo     onion
-bonobo   goon      oozing
-boob     gorging   origin
-booboo   gorgon    orzo
-booing   goring    ribbon
-boon     gringo    ribboning
-boor     grog      rigor
-boozing  groin     robbing
-boring   ignoring  robin
-born     inborn    robing
-boron    ionizing  zoning
+amour   durum      puma
+arum    maraud     pump
+aura    mudroom    pupa
+aurora  murmur     purr
+dour    muumuu     rumor
+drum    paramour   rump
+duad    pompadour  updo
+dumdum  pour       uproar
+dump    proud

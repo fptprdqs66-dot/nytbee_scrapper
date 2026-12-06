@@ -1,0 +1,42 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-06
+Letters: uamordp
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: u, a, m, o, r, d, p (required: u)
+Total words: 26
+Pangrams: 1
+
+Pangrams (bolded):
+**pompadour**
+
+Spelling Bee Grid:
+      |  4 | 5 | 6 | 7 | 8 | 9 | Total
+------+----+---+---+---+---+---+------
+A     |  2 | 1 | 1 | 0 | 0 | 0 |     4
+D     |  4 | 1 | 1 | 0 | 0 | 0 |     6
+M     |  0 | 0 | 3 | 1 | 0 | 0 |     4
+P     |  5 | 1 | 0 | 0 | 1 | 1 |     8
+R     |  1 | 1 | 0 | 0 | 0 | 0 |     2
+U     |  1 | 0 | 1 | 0 | 0 | 0 |     2
+Total | 13 | 4 | 6 | 1 | 1 | 1 |    26
+
+By length:
+4 letters (13): arum, aura, dour, drum, duad, dump, pour, puma, pump, pupa, purr, rump, updo
+5 letters (4): amour, durum, proud, rumor
+6 letters (6): aurora, dumdum, maraud, murmur, muumuu, uproar
+7 letters (1): mudroom
+8 letters (1): paramour
+9 letters (1): pompadour
+
+Alphabetical:
+amour   durum      puma
+arum    maraud     pump
+aura    mudroom    pupa
+aurora  murmur     purr
+dour    muumuu     rumor
+drum    paramour   rump
+duad    pompadour  updo
+dumdum  pour       uproar
+dump    proud
