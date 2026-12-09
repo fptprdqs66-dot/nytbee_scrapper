@@ -1,47 +1,48 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-08
-Letters: belizom
+Date: 2026-12-09
+Letters: lceounh
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: b, e, l, i, z, o, m (required: b)
-Total words: 36
-Pangrams: 2
+Letters: l, c, e, o, u, n, h (required: l)
+Total words: 40
+Pangrams: 1
 
 Pangrams (bolded):
-**immobilize**, **mobilize**
+**luncheon**
 BINGO
 
 Spelling Bee Grid:
-      |  4 |  5 | 6 | 7 | 8 | 10 | Total
-------+----+----+---+---+---+----+------
-B     | 11 |  8 | 2 | 0 | 0 |  0 |    21
-E     |  0 |  0 | 1 | 0 | 1 |  0 |     2
-I     |  0 |  0 | 1 | 0 | 1 |  1 |     3
-L     |  3 |  2 | 0 | 1 | 0 |  0 |     6
-M     |  0 |  0 | 1 | 0 | 1 |  0 |     2
-O     |  1 |  0 | 0 | 0 | 0 |  0 |     1
-Z     |  0 |  0 | 1 | 0 | 0 |  0 |     1
-Total | 15 | 10 | 6 | 1 | 3 |  1 |    36
+      |  4 | 5 | 6 | 7 | 8 | Total
+------+----+---+---+---+---+------
+C     |  4 | 3 | 3 | 3 | 0 |    13
+E     |  0 | 0 | 0 | 1 | 0 |     1
+H     |  4 | 1 | 0 | 0 | 1 |     6
+L     |  9 | 2 | 1 | 0 | 1 |    13
+N     |  2 | 0 | 0 | 1 | 0 |     3
+O     |  1 | 0 | 0 | 0 | 0 |     1
+U     |  0 | 1 | 1 | 0 | 1 |     3
+Total | 20 | 7 | 5 | 5 | 3 |    40
 
 By length:
-4 letters (15): bell, bile, bill, blob, boil, boll, bolo, bomb, boob, boom, bozo, limb, lobe, lobo, oboe
-5 letters (10): belie, belle, bezel, bible, biome, bloom, bombe, booze, libel, limbo
-6 letters (6): bobble, booboo, emblem, imbibe, mobile, zombie
-7 letters (1): libelee
-8 letters (3): embezzle, immobile, mobilize
-10 letters (1): immobilize
+4 letters (20): cell, clue, cool, cull, heel, hell, hole, hull, lech, loch, loco, loll, lone, loon, lull, lulu, lune, noel, null, oleo
+5 letters (7): cello, clone, colon, hello, leech, lunch, uncle
+6 letters (5): clench, cloche, coulee, louche, uncool
+7 letters (5): cellule, colleen, colonel, echelon, nucleon
+8 letters (3): hellhole, luncheon, unclench
 
 Alphabetical:
-belie   boll      immobile
-bell    bolo      immobilize
-belle   bomb      libel
-bezel   bombe     libelee
-bible   boob      limb
-bile    booboo    limbo
-bill    boom      lobe
-biome   booze     lobo
-blob    bozo      mobile
-bloom   embezzle  mobilize
-bobble  emblem    oboe
-boil    imbibe    zombie
+cell     heel      lull
+cello    hell      lulu
+cellule  hellhole  lunch
+clench   hello     luncheon
+cloche   hole      lune
+clone    hull      noel
+clue     lech      nucleon
+colleen  leech     null
+colon    loch      oleo
+colonel  loco      uncle
+cool     loll      unclench
+coulee   lone      uncool
+cull     loon
+echelon  louche
