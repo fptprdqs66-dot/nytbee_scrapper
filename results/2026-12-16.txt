@@ -1,0 +1,33 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-16
+Letters: wholtid
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: w, h, o, l, t, i, d (required: w)
+Total words: 19
+Pangrams: 0
+
+Spelling Bee Grid:
+      |  4 | 5 | 6 | 8 | 9 | Total
+------+----+---+---+---+---+------
+H     |  1 | 0 | 1 | 0 | 0 |     2
+T     |  1 | 1 | 1 | 0 | 0 |     3
+W     |  8 | 2 | 2 | 1 | 1 |    14
+Total | 10 | 3 | 4 | 1 | 1 |    19
+
+By length:
+4 letters (10): howl, twit, whit, wild, will, wilt, with, wood, wool, woot
+5 letters (3): twill, widow, width
+6 letters (4): hollow, twilit, willow, woohoo
+8 letters (1): wildwood
+9 letters (1): widowhood
+
+Alphabetical:
+hollow  widowhood  with
+howl    width      wood
+twilit  wild       woohoo
+twill   wildwood   wool
+twit    will       woot
+whit    willow
+widow   wilt
