@@ -1,33 +1,52 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-16
-Letters: wholtid
+Date: 2026-12-18
+Letters: laoctrb
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: w, h, o, l, t, i, d (required: w)
-Total words: 19
+Letters: l, a, o, c, t, r, b (required: l)
+Total words: 60
 Pangrams: 0
+BINGO
 
 Spelling Bee Grid:
-      |  4 | 5 | 6 | 8 | 9 | Total
-------+----+---+---+---+---+------
-H     |  1 | 0 | 1 | 0 | 0 |     2
-T     |  1 | 1 | 1 | 0 | 0 |     3
-W     |  8 | 2 | 2 | 1 | 1 |    14
-Total | 10 | 3 | 4 | 1 | 1 |    19
+      |  4 |  5 | 6 | 7 | 8 | 9 | Total
+------+----+----+---+---+---+---+------
+A     |  1 |  3 | 1 | 0 | 0 | 1 |     6
+B     | 10 |  1 | 2 | 0 | 0 | 0 |    13
+C     |  6 |  5 | 6 | 2 | 1 | 0 |    20
+L     |  4 |  3 | 0 | 1 | 0 | 0 |     8
+O     |  1 |  1 | 0 | 0 | 0 | 0 |     2
+R     |  1 |  0 | 0 | 1 | 1 | 0 |     3
+T     |  4 |  3 | 0 | 1 | 0 | 0 |     8
+Total | 27 | 16 | 9 | 5 | 2 | 1 |    60
 
 By length:
-4 letters (10): howl, twit, whit, wild, will, wilt, with, wood, wool, woot
-5 letters (3): twill, widow, width
-6 letters (4): hollow, twilit, willow, woohoo
-8 letters (1): wildwood
-9 letters (1): widowhood
+4 letters (27): alto, ball, blab, blat, blob, bloc, blot, bola, boll, bolo, bolt, call, clot, coal, cola, colt, cool, lobo, loco, loll, loot, oral, roll, talc, tall, toll, tool
+5 letters (16): allot, altar, atoll, bloat, cabal, calla, carol, color, coral, labor, local, lotto, octal, tabla, total, troll
+6 letters (9): aortal, ballot, blotto, cabala, cloaca, cobalt, collab, collar, corral
+7 letters (5): catcall, corolla, locator, rollbar, toolbar
+8 letters (2): callaloo, robocall
+9 letters (1): allocator
 
 Alphabetical:
-hollow  widowhood  with
-howl    width      wood
-twilit  wild       woohoo
-twill   wildwood   wool
-twit    will       woot
-whit    willow
-widow   wilt
+allocator  cabala    lobo
+allot      call      local
+altar      calla     locator
+alto       callaloo  loco
+aortal     carol     loll
+atoll      catcall   loot
+ball       cloaca    lotto
+ballot     clot      octal
+blab       coal      oral
+blat       cobalt    robocall
+bloat      cola      roll
+blob       collab    rollbar
+bloc       collar    tabla
+blot       color     talc
+blotto     colt      tall
+bola       cool      toll
+boll       coral     tool
+bolo       corolla   toolbar
+bolt       corral    total
+cabal      labor     troll
