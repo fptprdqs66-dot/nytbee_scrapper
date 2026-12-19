@@ -1,0 +1,45 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-19
+Letters: tenhump
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: t, e, n, h, u, m, p (required: t)
+Total words: 40
+Pangrams: 0
+BINGO
+
+Spelling Bee Grid:
+      |  4 | 5 | 6 | 7 | 8 | Total
+------+----+---+---+---+---+------
+E     |  0 | 0 | 0 | 1 | 0 |     1
+H     |  1 | 0 | 0 | 0 | 0 |     1
+M     |  5 | 0 | 2 | 0 | 0 |     7
+N     |  0 | 0 | 0 | 0 | 1 |     1
+P     |  3 | 0 | 1 | 0 | 0 |     4
+T     |  9 | 8 | 4 | 0 | 1 |    22
+U     |  0 | 1 | 2 | 1 | 0 |     4
+Total | 18 | 9 | 9 | 2 | 2 |    40
+
+By length:
+4 letters (18): hunt, meet, mete, meth, mute, mutt, pent, punt, putt, teem, teen, temp, tent, thee, them, then, tune, tutu
+5 letters (9): teeth, tempt, tenet, tenth, tepee, theme, thump, tutee, unmet
+6 letters (9): meetup, mentee, puppet, teepee, teethe, tempeh, tuneup, unmute, untune
+7 letters (2): entente, umpteen
+8 letters (2): nepenthe, tenement
+
+Alphabetical:
+entente   teem      them
+hunt      teen      theme
+meet      teepee    then
+meetup    teeth     thump
+mentee    teethe    tune
+mete      temp      tuneup
+meth      tempeh    tutee
+mute      tempt     tutu
+mutt      tenement  umpteen
+nepenthe  tenet     unmet
+pent      tent      unmute
+punt      tenth     untune
+puppet    tepee
+putt      thee
