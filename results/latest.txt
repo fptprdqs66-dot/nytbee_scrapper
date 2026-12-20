@@ -1,45 +1,52 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-19
-Letters: tenhump
+Date: 2026-12-20
+Letters: eagpinh
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: t, e, n, h, u, m, p (required: t)
-Total words: 40
-Pangrams: 0
+Letters: e, a, g, p, i, n, h (required: e)
+Total words: 49
+Pangrams: 2 (perfect: 1)
+
+Pangrams (bolded):
+**happening**, **heaping**
 BINGO
 
 Spelling Bee Grid:
-      |  4 | 5 | 6 | 7 | 8 | Total
-------+----+---+---+---+---+------
-E     |  0 | 0 | 0 | 1 | 0 |     1
-H     |  1 | 0 | 0 | 0 | 0 |     1
-M     |  5 | 0 | 2 | 0 | 0 |     7
-N     |  0 | 0 | 0 | 0 | 1 |     1
-P     |  3 | 0 | 1 | 0 | 0 |     4
-T     |  9 | 8 | 4 | 0 | 1 |    22
-U     |  0 | 1 | 2 | 1 | 0 |     4
-Total | 18 | 9 | 9 | 2 | 2 |    40
+      |  4 |  5 |  6 | 7 | 8 | 9 | Total
+------+----+----+----+---+---+---+------
+A     |  0 |  2 |  1 | 0 | 0 | 0 |     3
+E     |  1 |  0 |  3 | 0 | 1 | 0 |     5
+G     |  4 |  2 |  0 | 0 | 0 | 0 |     6
+H     |  1 |  3 |  4 | 1 | 0 | 1 |    10
+I     |  0 |  2 |  0 | 0 | 0 | 0 |     2
+N     |  4 |  1 |  0 | 1 | 1 | 0 |     7
+P     |  6 |  3 |  3 | 4 | 0 | 0 |    16
+Total | 16 | 13 | 11 | 6 | 2 | 1 |    49
 
 By length:
-4 letters (18): hunt, meet, mete, meth, mute, mutt, pent, punt, putt, teem, teen, temp, tent, thee, them, then, tune, tutu
-5 letters (9): teeth, tempt, tenet, tenth, tepee, theme, thump, tutee, unmet
-6 letters (9): meetup, mentee, puppet, teepee, teethe, tempeh, tuneup, unmute, untune
-7 letters (2): entente, umpteen
-8 letters (2): nepenthe, tenement
+4 letters (16): epee, gage, gape, gene, ghee, heap, nape, neap, nene, nine, page, pane, peen, peep, pine, pipe
+5 letters (13): agape, apnea, genie, genii, henge, henna, hinge, inane, innie, neigh, paean, penne, phage
+6 letters (11): ageing, egging, engage, engine, happen, heinie, hieing, hippie, peahen, peeing, pigpen
+7 letters (6): heaping, ninepin, peeping, pegging, penning, pepping
+8 letters (2): engaging, neighing
+9 letters (1): happening
 
 Alphabetical:
-entente   teem      them
-hunt      teen      theme
-meet      teepee    then
-meetup    teeth     thump
-mentee    teethe    tune
-mete      temp      tuneup
-meth      tempeh    tutee
-mute      tempt     tutu
-mutt      tenement  umpteen
-nepenthe  tenet     unmet
-pent      tent      unmute
-punt      tenth     untune
-puppet    tepee
-putt      thee
+agape      heaping   page
+ageing     heinie    pane
+apnea      henge     peahen
+egging     henna     peeing
+engage     hieing    peen
+engaging   hinge     peep
+engine     hippie    peeping
+epee       inane     pegging
+gage       innie     penne
+gape       nape      penning
+gene       neap      pepping
+genie      neigh     phage
+genii      neighing  pigpen
+ghee       nene      pine
+happen     nine      pipe
+happening  ninepin
+heap       paean
