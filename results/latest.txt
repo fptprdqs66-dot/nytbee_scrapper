@@ -1,52 +1,44 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-20
-Letters: eagpinh
+Date: 2026-12-21
+Letters: kamonrw
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: e, a, g, p, i, n, h (required: e)
-Total words: 49
+Letters: k, a, m, o, n, r, w (required: k)
+Total words: 25
 Pangrams: 2 (perfect: 1)
 
 Pangrams (bolded):
-**happening**, **heaping**
+**workman**, **workwoman**
 BINGO
 
 Spelling Bee Grid:
-      |  4 |  5 |  6 | 7 | 8 | 9 | Total
-------+----+----+----+---+---+---+------
-A     |  0 |  2 |  1 | 0 | 0 | 0 |     3
-E     |  1 |  0 |  3 | 0 | 1 | 0 |     5
-G     |  4 |  2 |  0 | 0 | 0 | 0 |     6
-H     |  1 |  3 |  4 | 1 | 0 | 1 |    10
-I     |  0 |  2 |  0 | 0 | 0 | 0 |     2
-N     |  4 |  1 |  0 | 1 | 1 | 0 |     7
-P     |  6 |  3 |  3 | 4 | 0 | 0 |    16
-Total | 16 | 13 | 11 | 6 | 2 | 1 |    49
+      |  4 | 5 | 6 | 7 | 8 | 9 | Total
+------+----+---+---+---+---+---+------
+A     |  1 | 0 | 1 | 0 | 0 | 0 |     2
+K     |  4 | 5 | 1 | 0 | 0 | 0 |    10
+M     |  3 | 0 | 0 | 0 | 0 | 0 |     3
+N     |  1 | 0 | 0 | 1 | 0 | 0 |     2
+O     |  1 | 0 | 0 | 0 | 0 | 0 |     1
+R     |  2 | 0 | 0 | 0 | 0 | 0 |     2
+W     |  2 | 0 | 0 | 1 | 1 | 1 |     5
+Total | 14 | 5 | 2 | 2 | 1 | 1 |    25
 
 By length:
-4 letters (16): epee, gage, gape, gene, ghee, heap, nape, neap, nene, nine, page, pane, peen, peep, pine, pipe
-5 letters (13): agape, apnea, genie, genii, henge, henna, hinge, inane, innie, neigh, paean, penne, phage
-6 letters (11): ageing, egging, engage, engine, happen, heinie, hieing, hippie, peahen, peeing, pigpen
-7 letters (6): heaping, ninepin, peeping, pegging, penning, pepping
-8 letters (2): engaging, neighing
-9 letters (1): happening
+4 letters (14): amok, knar, know, koan, kook, mako, mark, monk, nook, okra, rank, rook, wonk, work
+5 letters (5): karma, known, korma, krona, kroon
+6 letters (2): anorak, kronor
+7 letters (2): nonwork, workman
+8 letters (1): workroom
+9 letters (1): workwoman
 
 Alphabetical:
-agape      heaping   page
-ageing     heinie    pane
-apnea      henge     peahen
-egging     henna     peeing
-engage     hieing    peen
-engaging   hinge     peep
-engine     hippie    peeping
-epee       inane     pegging
-gage       innie     penne
-gape       nape      penning
-gene       neap      pepping
-genie      neigh     phage
-genii      neighing  pigpen
-ghee       nene      pine
-happen     nine      pipe
-happening  ninepin
-heap       paean
+amok    krona    rank
+anorak  kronor   rook
+karma   kroon    wonk
+knar    mako     work
+know    mark     workman
+known   monk     workroom
+koan    nonwork  workwoman
+kook    nook
+korma   okra

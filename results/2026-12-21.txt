@@ -1,0 +1,44 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-21
+Letters: kamonrw
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: k, a, m, o, n, r, w (required: k)
+Total words: 25
+Pangrams: 2 (perfect: 1)
+
+Pangrams (bolded):
+**workman**, **workwoman**
+BINGO
+
+Spelling Bee Grid:
+      |  4 | 5 | 6 | 7 | 8 | 9 | Total
+------+----+---+---+---+---+---+------
+A     |  1 | 0 | 1 | 0 | 0 | 0 |     2
+K     |  4 | 5 | 1 | 0 | 0 | 0 |    10
+M     |  3 | 0 | 0 | 0 | 0 | 0 |     3
+N     |  1 | 0 | 0 | 1 | 0 | 0 |     2
+O     |  1 | 0 | 0 | 0 | 0 | 0 |     1
+R     |  2 | 0 | 0 | 0 | 0 | 0 |     2
+W     |  2 | 0 | 0 | 1 | 1 | 1 |     5
+Total | 14 | 5 | 2 | 2 | 1 | 1 |    25
+
+By length:
+4 letters (14): amok, knar, know, koan, kook, mako, mark, monk, nook, okra, rank, rook, wonk, work
+5 letters (5): karma, known, korma, krona, kroon
+6 letters (2): anorak, kronor
+7 letters (2): nonwork, workman
+8 letters (1): workroom
+9 letters (1): workwoman
+
+Alphabetical:
+amok    krona    rank
+anorak  kronor   rook
+karma   kroon    wonk
+knar    mako     work
+know    mark     workman
+known   monk     workroom
+koan    nonwork  workwoman
+kook    nook
+korma   okra
