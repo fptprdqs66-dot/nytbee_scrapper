@@ -1,44 +1,36 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-21
-Letters: kamonrw
+Date: 2026-12-22
+Letters: ichpyrt
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: k, a, m, o, n, r, w (required: k)
-Total words: 25
-Pangrams: 2 (perfect: 1)
-
-Pangrams (bolded):
-**workman**, **workwoman**
-BINGO
+Letters: i, c, h, p, y, r, t (required: i)
+Total words: 26
+Pangrams: 0
 
 Spelling Bee Grid:
-      |  4 | 5 | 6 | 7 | 8 | 9 | Total
-------+----+---+---+---+---+---+------
-A     |  1 | 0 | 1 | 0 | 0 | 0 |     2
-K     |  4 | 5 | 1 | 0 | 0 | 0 |    10
-M     |  3 | 0 | 0 | 0 | 0 | 0 |     3
-N     |  1 | 0 | 0 | 1 | 0 | 0 |     2
-O     |  1 | 0 | 0 | 0 | 0 | 0 |     1
-R     |  2 | 0 | 0 | 0 | 0 | 0 |     2
-W     |  2 | 0 | 0 | 1 | 1 | 1 |     5
-Total | 14 | 5 | 2 | 2 | 1 | 1 |    25
+      |  4 |  5 | 6 | Total
+------+----+----+---+------
+C     |  4 |  2 | 3 |     9
+H     |  0 |  2 | 0 |     2
+I     |  2 |  1 | 0 |     3
+P     |  2 |  4 | 0 |     6
+R     |  1 |  0 | 0 |     1
+T     |  2 |  1 | 2 |     5
+Total | 11 | 10 | 5 |    26
 
 By length:
-4 letters (14): amok, knar, know, koan, kook, mako, mark, monk, nook, okra, rank, rook, wonk, work
-5 letters (5): karma, known, korma, krona, kroon
-6 letters (2): anorak, kronor
-7 letters (2): nonwork, workman
-8 letters (1): workroom
-9 letters (1): workwoman
+4 letters (11): chic, chip, chit, city, itch, itty, pith, pity, rich, tipi, trip
+5 letters (10): chirp, cirri, hippy, hitch, itchy, pipit, pitch, pithy, pricy, tippy
+6 letters (5): chichi, citric, critic, thirty, trippy
 
 Alphabetical:
-amok    krona    rank
-anorak  kronor   rook
-karma   kroon    wonk
-knar    mako     work
-know    mark     workman
-known   monk     workroom
-koan    nonwork  workwoman
-kook    nook
-korma   okra
+chic    hippy  pity
+chichi  hitch  pricy
+chip    itch   rich
+chirp   itchy  thirty
+chit    itty   tipi
+cirri   pipit  tippy
+citric  pitch  trip
+city    pith   trippy
+critic  pithy

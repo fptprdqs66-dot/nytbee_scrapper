@@ -1,0 +1,36 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-22
+Letters: ichpyrt
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: i, c, h, p, y, r, t (required: i)
+Total words: 26
+Pangrams: 0
+
+Spelling Bee Grid:
+      |  4 |  5 | 6 | Total
+------+----+----+---+------
+C     |  4 |  2 | 3 |     9
+H     |  0 |  2 | 0 |     2
+I     |  2 |  1 | 0 |     3
+P     |  2 |  4 | 0 |     6
+R     |  1 |  0 | 0 |     1
+T     |  2 |  1 | 2 |     5
+Total | 11 | 10 | 5 |    26
+
+By length:
+4 letters (11): chic, chip, chit, city, itch, itty, pith, pity, rich, tipi, trip
+5 letters (10): chirp, cirri, hippy, hitch, itchy, pipit, pitch, pithy, pricy, tippy
+6 letters (5): chichi, citric, critic, thirty, trippy
+
+Alphabetical:
+chic    hippy  pity
+chichi  hitch  pricy
+chip    itch   rich
+chirp   itchy  thirty
+chit    itty   tipi
+cirri   pipit  tippy
+citric  pitch  trip
+city    pith   trippy
+critic  pithy
