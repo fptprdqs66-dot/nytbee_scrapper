@@ -1,0 +1,47 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-23
+Letters: nbiloth
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: n, b, i, l, o, t, h (required: n)
+Total words: 31
+Pangrams: 1
+
+Pangrams (bolded):
+**billionth**
+BINGO
+
+Spelling Bee Grid:
+      |  4 | 5 | 6 | 7 | 9 | 10 | 11 | Total
+------+----+---+---+---+---+----+----+------
+B     |  2 | 1 | 5 | 1 | 1 |  0 |  0 |    10
+H     |  1 | 0 | 1 | 0 | 0 |  0 |  0 |     2
+I     |  1 | 0 | 0 | 1 | 0 |  1 |  0 |     3
+L     |  4 | 0 | 1 | 0 | 0 |  0 |  0 |     5
+N     |  2 | 1 | 1 | 0 | 1 |  0 |  1 |     6
+O     |  1 | 1 | 0 | 0 | 0 |  0 |  0 |     2
+T     |  3 | 0 | 0 | 0 | 0 |  0 |  0 |     3
+Total | 14 | 3 | 8 | 2 | 2 |  1 |  1 |    31
+
+By length:
+4 letters (14): blin, boon, hint, into, lint, lion, loin, loon, noob, noon, onto, thin, tint, toon
+5 letters (3): blini, ninth, onion
+6 letters (8): biotin, bobbin, bonbon, bonito, bonobo, hobnob, lotion, notion
+7 letters (2): billion, inhibit
+9 letters (2): billionth, nonillion
+10 letters (1): inhibition
+11 letters (1): nonillionth
+
+Alphabetical:
+billion    hobnob      nonillionth
+billionth  inhibit     noob
+biotin     inhibition  noon
+blin       into        notion
+blini      lint        onion
+bobbin     lion        onto
+bonbon     loin        thin
+bonito     loon        tint
+bonobo     lotion      toon
+boon       ninth
+hint       nonillion
