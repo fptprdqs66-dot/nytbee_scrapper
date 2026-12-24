@@ -1,47 +1,40 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-23
-Letters: nbiloth
+Date: 2026-12-24
+Letters: echimny
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: n, b, i, l, o, t, h (required: n)
-Total words: 31
-Pangrams: 1
-
-Pangrams (bolded):
-**billionth**
+Letters: e, c, h, i, m, n, y (required: e)
+Total words: 26
+Pangrams: 0
 BINGO
 
 Spelling Bee Grid:
-      |  4 | 5 | 6 | 7 | 9 | 10 | 11 | Total
-------+----+---+---+---+---+----+----+------
-B     |  2 | 1 | 5 | 1 | 1 |  0 |  0 |    10
-H     |  1 | 0 | 1 | 0 | 0 |  0 |  0 |     2
-I     |  1 | 0 | 0 | 1 | 0 |  1 |  0 |     3
-L     |  4 | 0 | 1 | 0 | 0 |  0 |  0 |     5
-N     |  2 | 1 | 1 | 0 | 1 |  0 |  1 |     6
-O     |  1 | 1 | 0 | 0 | 0 |  0 |  0 |     2
-T     |  3 | 0 | 0 | 0 | 0 |  0 |  0 |     3
-Total | 14 | 3 | 8 | 2 | 2 |  1 |  1 |    31
+      |  4 |  5 | 6 | 8 | 9 | Total
+------+----+----+---+---+---+------
+C     |  0 |  2 | 0 | 0 | 0 |     2
+E     |  0 |  2 | 0 | 1 | 0 |     3
+H     |  1 |  2 | 1 | 1 | 0 |     5
+I     |  0 |  1 | 1 | 0 | 1 |     3
+M     |  5 |  1 | 0 | 0 | 0 |     6
+N     |  3 |  2 | 0 | 0 | 0 |     5
+Y     |  1 |  1 | 0 | 0 | 0 |     2
+Total | 10 | 11 | 2 | 2 | 1 |    26
 
 By length:
-4 letters (14): blin, boon, hint, into, lint, lion, loin, loon, noob, noon, onto, thin, tint, toon
-5 letters (3): blini, ninth, onion
-6 letters (8): biotin, bobbin, bonbon, bonito, bonobo, hobnob, lotion, notion
-7 letters (2): billion, inhibit
-9 letters (2): billionth, nonillion
-10 letters (1): inhibition
-11 letters (1): nonillionth
+4 letters (10): heme, meme, mice, mien, mime, mine, nene, nice, nine, yech
+5 letters (11): chime, chyme, emcee, enemy, hence, hymen, innie, mince, niche, niece, yecch
+6 letters (2): heinie, icemen
+8 letters (2): eminence, henchmen
+9 letters (1): imminence
 
 Alphabetical:
-billion    hobnob      nonillionth
-billionth  inhibit     noob
-biotin     inhibition  noon
-blin       into        notion
-blini      lint        onion
-bobbin     lion        onto
-bonbon     loin        thin
-bonito     loon        tint
-bonobo     lotion      toon
-boon       ninth
-hint       nonillion
+chime     hymen      mine
+chyme     icemen     nene
+emcee     imminence  nice
+eminence  innie      niche
+enemy     meme       niece
+heinie    mice       nine
+heme      mien       yecch
+hence     mime       yech
+henchmen  mince
