@@ -1,0 +1,47 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-26
+Letters: abidngy
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: a, b, i, d, n, g, y (required: a)
+Total words: 49
+Pangrams: 0
+
+Spelling Bee Grid:
+      |  4 |  5 | 6 |  7 | 8 | 9 | Total
+------+----+----+---+----+---+---+------
+A     |  0 |  2 | 3 |  1 | 0 | 0 |     6
+B     |  4 |  2 | 4 |  7 | 1 | 1 |    19
+D     |  2 |  2 | 0 |  1 | 0 | 0 |     5
+G     |  3 |  1 | 0 |  5 | 0 | 0 |     9
+N     |  3 |  3 | 0 |  2 | 1 | 0 |     9
+Y     |  1 |  0 | 0 |  0 | 0 | 0 |     1
+Total | 13 | 10 | 7 | 16 | 2 | 1 |    49
+
+By length:
+4 letters (13): baba, baby, band, bang, dang, dyad, gaga, gain, gang, naan, nada, nana, yang
+5 letters (10): again, aging, baddy, baggy, daddy, dandy, gabby, naggy, naiad, nanny
+6 letters (7): adding, aiding, angina, baaing, banana, banyan, baying
+7 letters (16): abiding, babying, badging, bagging, bandana, banding, banging, banning, dabbing, gabbing, gadding, gagging, gaining, ganging, nabbing, nagging
+8 letters (2): bandanna, nannying
+9 letters (1): bandaging
+
+Alphabetical:
+abiding    bandana   gagging
+adding     bandanna  gain
+again      banding   gaining
+aging      bang      gang
+aiding     banging   ganging
+angina     banning   naan
+baaing     banyan    nabbing
+baba       baying    nada
+baby       dabbing   nagging
+babying    daddy     naggy
+baddy      dandy     naiad
+badging    dang      nana
+bagging    dyad      nanny
+baggy      gabbing   nannying
+banana     gabby     yang
+band       gadding
+bandaging  gaga
