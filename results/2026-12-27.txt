@@ -1,0 +1,53 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-27
+Letters: uadltev
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: u, a, d, l, t, e, v (required: u)
+Total words: 53
+Pangrams: 3 (perfect: 1)
+
+Pangrams (bolded):
+**evaluated**, **valuated**, **vaulted**
+BINGO
+
+Spelling Bee Grid:
+      |  4 |  5 |  6 | 7 | 8 | 9 | Total
+------+----+----+----+---+---+---+------
+A     |  0 |  1 |  1 | 2 | 1 | 0 |     5
+D     |  6 |  2 |  3 | 3 | 1 | 0 |    15
+E     |  0 |  2 |  1 | 0 | 1 | 1 |     5
+L     |  5 |  0 |  3 | 0 | 0 | 0 |     8
+T     |  2 |  2 |  1 | 0 | 0 | 0 |     5
+U     |  1 |  2 |  1 | 1 | 1 | 0 |     6
+V     |  0 |  3 |  3 | 2 | 1 | 0 |     9
+Total | 14 | 12 | 13 | 8 | 5 | 1 |    53
+
+By length:
+4 letters (14): duad, dual, dude, duel, duet, dull, laud, luau, lull, lulu, lute, taut, tutu, uvea
+5 letters (12): adult, duded, duvet, elude, etude, tulle, tutee, uveal, uvula, value, vault, vulva
+6 letters (13): allude, delude, dueled, dulled, eluded, lauded, lulled, luteal, tutted, uvulae, valued, vulvae, vulval
+7 letters (8): adulate, alluded, deluded, devalue, duetted, ululate, valuate, vaulted
+8 letters (5): adulated, devalued, evaluate, ululated, valuated
+9 letters (1): evaluated
+
+Alphabetical:
+adulate   dulled     tutted
+adulated  duvet      tutu
+adult     elude      ululate
+allude    eluded     ululated
+alluded   etude      uvea
+delude    evaluate   uveal
+deluded   evaluated  uvula
+devalue   laud       uvulae
+devalued  lauded     valuate
+duad      luau       valuated
+dual      lull       value
+dude      lulled     valued
+duded     lulu       vault
+duel      lute       vaulted
+dueled    luteal     vulva
+duet      taut       vulvae
+duetted   tulle      vulval
+dull      tutee
