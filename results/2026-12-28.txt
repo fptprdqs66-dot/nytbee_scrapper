@@ -1,0 +1,35 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-28
+Letters: ofluthm
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: o, f, l, u, t, h, m (required: o)
+Total words: 27
+Pangrams: 0
+
+Spelling Bee Grid:
+      |  4 | 5 | 7 | Total
+------+----+---+---+------
+F     |  3 | 1 | 0 |     4
+H     |  3 | 0 | 1 |     4
+L     |  5 | 1 | 0 |     6
+M     |  4 | 2 | 0 |     6
+T     |  6 | 1 | 0 |     7
+Total | 21 | 5 | 1 |    27
+
+By length:
+4 letters (21): fool, foot, foul, holt, hoof, hoot, loft, loll, loom, loot, lout, moll, molt, moot, moth, thou, tofu, toll, tool, toot, tout
+5 letters (5): flout, lotto, motto, mouth, tooth
+7 letters (1): hotfoot
+
+Alphabetical:
+flout    loll   motto
+fool     loom   mouth
+foot     loot   thou
+foul     lotto  tofu
+holt     lout   toll
+hoof     moll   tool
+hoot     molt   toot
+hotfoot  moot   tooth
+loft     moth   tout
