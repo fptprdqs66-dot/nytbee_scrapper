@@ -1,53 +1,47 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-29
-Letters: dbegtio
+Date: 2026-12-30
+Letters: raiyptc
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: d, b, e, g, t, i, o (required: d)
-Total words: 64
-Pangrams: 1 (perfect: 1)
-
-Pangrams (bolded):
-**bigoted**
+Letters: r, a, i, y, p, t, c (required: r)
+Total words: 57
+Pangrams: 0
 
 Spelling Bee Grid:
-      |  4 |  5 |  6 | 7 | Total
-------+----+----+----+---+------
-B     |  2 |  4 |  7 | 3 |    16
-D     |  7 |  8 |  7 | 1 |    23
-E     |  2 |  3 |  2 | 0 |     7
-G     |  1 |  3 |  2 | 0 |     6
-I     |  0 |  1 |  1 | 0 |     2
-T     |  4 |  2 |  4 | 0 |    10
-Total | 16 | 21 | 23 | 4 |    64
+      |  4 |  5 |  6 | 7 | 8 | Total
+------+----+----+----+---+---+------
+A     |  3 |  4 |  2 | 2 | 0 |    11
+C     |  3 |  6 |  3 | 0 | 1 |    13
+P     |  4 |  3 |  3 | 3 | 0 |    13
+R     |  2 |  2 |  1 | 2 | 0 |     7
+T     |  5 |  5 |  3 | 0 | 0 |    13
+Total | 17 | 20 | 12 | 7 | 1 |    57
 
 By length:
-4 letters (16): bide, bode, debt, deed, died, diet, dodo, doge, dote, edge, edit, good, teed, tide, tied, toed
-5 letters (21): bided, bidet, boded, booed, debit, digit, diode, ditto, dodge, doggo, dogie, doted, ebbed, edged, egged, geode, geoid, gibed, idiot, tided, toted
-6 letters (23): bedded, begged, betide, bobbed, bodied, bogged, booted, deeded, dieted, dodged, dogged, doggie, doobie, dotted, eddied, edited, gigged, goodie, iodide, tidbit, tidied, togged, tooted
-7 letters (4): betided, bigoted, boogied, debited
+4 letters (17): airy, aria, arty, carp, cart, crap, pair, part, prat, pray, racy, rapt, tarp, tart, trap, tray, trip
+5 letters (20): apart, array, atria, attar, capri, carat, carpi, carry, circa, cirri, parry, party, pricy, raita, ratty, tapir, tarry, tiara, tract, trait
+6 letters (12): apiary, arctic, citric, crappy, critic, papyri, parity, piracy, rarity, tartar, trappy, trippy
+7 letters (7): apparat, attract, partita, piratic, priapic, ratatat, rattrap
+8 letters (1): cataract
 
 Alphabetical:
-bedded   diet    edited
-begged   dieted  egged
-betide   digit   geode
-betided  diode   geoid
-bide     ditto   gibed
-bided    dodge   gigged
-bidet    dodged  good
-bigoted  dodo    goodie
-bobbed   doge    idiot
-bode     dogged  iodide
-boded    doggie  teed
-bodied   doggo   tidbit
-bogged   dogie   tide
-booed    doobie  tided
-boogied  dote    tidied
-booted   doted   tied
-debit    dotted  toed
-debited  ebbed   togged
-debt     eddied  tooted
-deed     edge    toted
-deeded   edged
-died     edit
+airy      cirri    raita
+apart     citric   rapt
+apiary    crap     rarity
+apparat   crappy   ratatat
+arctic    critic   rattrap
+aria      pair     ratty
+array     papyri   tapir
+arty      parity   tarp
+atria     parry    tarry
+attar     part     tart
+attract   partita  tartar
+capri     party    tiara
+carat     piracy   tract
+carp      piratic  trait
+carpi     prat     trap
+carry     pray     trappy
+cart      priapic  tray
+cataract  pricy    trip
+circa     racy     trippy
