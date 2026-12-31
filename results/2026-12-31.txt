@@ -1,0 +1,44 @@
+NYT Spelling Bee Daily Results
+Date: 2026-12-31
+Letters: alyumnh
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: a, l, y, u, m, n, h (required: a)
+Total words: 40
+Pangrams: 0
+BINGO
+
+Spelling Bee Grid:
+      |  4 |  5 | 6 | 8 | Total
+------+----+----+---+---+------
+A     |  4 |  3 | 3 | 1 |    11
+H     |  3 |  2 | 0 | 0 |     5
+L     |  3 |  1 | 2 | 0 |     6
+M     |  5 |  4 | 3 | 0 |    12
+N     |  2 |  1 | 0 | 0 |     3
+U     |  1 |  1 | 0 | 0 |     2
+Y     |  1 |  0 | 0 | 0 |     1
+Total | 19 | 12 | 8 | 1 |    40
+
+By length:
+4 letters (19): ally, alum, amyl, anal, hall, haul, hula, lama, luau, luna, mall, mama, many, maul, myna, naan, nana, ulna, yuan
+5 letters (12): allay, annal, annul, halal, hammy, llama, mamma, manly, manna, mynah, nanny, unman
+6 letters (8): alumna, anally, annual, layman, lunula, mammal, manual, mullah
+8 letters (1): annually
+
+Alphabetical:
+allay     haul    manual
+ally      hula    many
+alum      lama    maul
+alumna    layman  mullah
+amyl      llama   myna
+anal      luau    mynah
+anally    luna    naan
+annal     lunula  nana
+annual    mall    nanny
+annually  mama    ulna
+annul     mamma   unman
+halal     mammal  yuan
+hall      manly
+hammy     manna

@@ -1,47 +1,44 @@
 NYT Spelling Bee Daily Results
-Date: 2026-12-30
-Letters: raiyptc
+Date: 2026-12-31
+Letters: alyumnh
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: r, a, i, y, p, t, c (required: r)
-Total words: 57
+Letters: a, l, y, u, m, n, h (required: a)
+Total words: 40
 Pangrams: 0
+BINGO
 
 Spelling Bee Grid:
-      |  4 |  5 |  6 | 7 | 8 | Total
-------+----+----+----+---+---+------
-A     |  3 |  4 |  2 | 2 | 0 |    11
-C     |  3 |  6 |  3 | 0 | 1 |    13
-P     |  4 |  3 |  3 | 3 | 0 |    13
-R     |  2 |  2 |  1 | 2 | 0 |     7
-T     |  5 |  5 |  3 | 0 | 0 |    13
-Total | 17 | 20 | 12 | 7 | 1 |    57
+      |  4 |  5 | 6 | 8 | Total
+------+----+----+---+---+------
+A     |  4 |  3 | 3 | 1 |    11
+H     |  3 |  2 | 0 | 0 |     5
+L     |  3 |  1 | 2 | 0 |     6
+M     |  5 |  4 | 3 | 0 |    12
+N     |  2 |  1 | 0 | 0 |     3
+U     |  1 |  1 | 0 | 0 |     2
+Y     |  1 |  0 | 0 | 0 |     1
+Total | 19 | 12 | 8 | 1 |    40
 
 By length:
-4 letters (17): airy, aria, arty, carp, cart, crap, pair, part, prat, pray, racy, rapt, tarp, tart, trap, tray, trip
-5 letters (20): apart, array, atria, attar, capri, carat, carpi, carry, circa, cirri, parry, party, pricy, raita, ratty, tapir, tarry, tiara, tract, trait
-6 letters (12): apiary, arctic, citric, crappy, critic, papyri, parity, piracy, rarity, tartar, trappy, trippy
-7 letters (7): apparat, attract, partita, piratic, priapic, ratatat, rattrap
-8 letters (1): cataract
+4 letters (19): ally, alum, amyl, anal, hall, haul, hula, lama, luau, luna, mall, mama, many, maul, myna, naan, nana, ulna, yuan
+5 letters (12): allay, annal, annul, halal, hammy, llama, mamma, manly, manna, mynah, nanny, unman
+6 letters (8): alumna, anally, annual, layman, lunula, mammal, manual, mullah
+8 letters (1): annually
 
 Alphabetical:
-airy      cirri    raita
-apart     citric   rapt
-apiary    crap     rarity
-apparat   crappy   ratatat
-arctic    critic   rattrap
-aria      pair     ratty
-array     papyri   tapir
-arty      parity   tarp
-atria     parry    tarry
-attar     part     tart
-attract   partita  tartar
-capri     party    tiara
-carat     piracy   tract
-carp      piratic  trait
-carpi     prat     trap
-carry     pray     trappy
-cart      priapic  tray
-cataract  pricy    trip
-circa     racy     trippy
+allay     haul    manual
+ally      hula    many
+alum      lama    maul
+alumna    layman  mullah
+amyl      llama   myna
+anal      luau    mynah
+anally    luna    naan
+annal     lunula  nana
+annual    mall    nanny
+annually  mama    ulna
+annul     mamma   unman
+halal     mammal  yuan
+hall      manly
+hammy     manna
