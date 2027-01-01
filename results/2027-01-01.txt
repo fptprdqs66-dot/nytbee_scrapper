@@ -1,0 +1,46 @@
+NYT Spelling Bee Daily Results
+Date: 2027-01-01
+Letters: exclpti
+
+NYT Spelling Bee Hint Page
+------------------------------
+Letters: e, x, c, l, p, t, i (required: e)
+Total words: 51
+Pangrams: 0
+
+Spelling Bee Grid:
+      |  4 |  5 |  6 | 7 | 8 | Total
+------+----+----+----+---+---+------
+C     |  2 |  1 |  0 | 0 | 0 |     3
+E     |  4 |  5 |  4 | 1 | 2 |    16
+I     |  0 |  0 |  1 | 0 | 0 |     1
+L     |  2 |  0 |  1 | 0 | 0 |     3
+P     |  6 |  5 |  3 | 1 | 1 |    16
+T     |  3 |  3 |  4 | 1 | 1 |    12
+Total | 17 | 14 | 13 | 3 | 4 |    51
+
+By length:
+4 letters (17): cell, cite, epee, epic, exec, exit, lice, lite, peel, peep, pelt, pile, pipe, plie, tell, text, tile
+5 letters (14): celli, elect, elite, excel, exile, expel, petit, piece, pipet, pixel, pixie, telex, tepee, title
+6 letters (13): elicit, except, excite, expect, icicle, little, pellet, peptic, petite, teepee, tippet, tipple, tittle
+7 letters (3): electee, pipette, textile
+8 letters (4): eclectic, expellee, pellicle, teletext
+
+Alphabetical:
+cell      expel     pipet
+celli     expellee  pipette
+cite      icicle    pixel
+eclectic  lice      pixie
+elect     lite      plie
+electee   little    teepee
+elicit    peel      teletext
+elite     peep      telex
+epee      pellet    tell
+epic      pellicle  tepee
+excel     pelt      text
+except    peptic    textile
+excite    petit     tile
+exec      petite    tippet
+exile     piece     tipple
+exit      pile      title
+expect    pipe      tittle
