@@ -1,46 +1,49 @@
 NYT Spelling Bee Daily Results
-Date: 2027-01-01
-Letters: exclpti
+Date: 2027-01-02
+Letters: lacimkb
 
 NYT Spelling Bee Hint Page
 ------------------------------
-Letters: e, x, c, l, p, t, i (required: e)
+Letters: l, a, c, i, m, k, b (required: l)
 Total words: 51
 Pangrams: 0
+BINGO
 
 Spelling Bee Grid:
-      |  4 |  5 |  6 | 7 | 8 | Total
-------+----+----+----+---+---+------
-C     |  2 |  1 |  0 | 0 | 0 |     3
-E     |  4 |  5 |  4 | 1 | 2 |    16
-I     |  0 |  0 |  1 | 0 | 0 |     1
-L     |  2 |  0 |  1 | 0 | 0 |     3
-P     |  6 |  5 |  3 | 1 | 1 |    16
-T     |  3 |  3 |  4 | 1 | 1 |    12
-Total | 17 | 14 | 13 | 3 | 4 |    51
+      |  4 |  5 | 6 | 7 | 8 | 9 | Total
+------+----+----+---+---+---+---+------
+A     |  0 |  2 | 1 | 1 | 0 | 0 |     4
+B     |  8 |  1 | 0 | 1 | 2 | 2 |    14
+C     |  3 |  7 | 1 | 0 | 1 | 0 |    12
+I     |  0 |  1 | 0 | 0 | 0 | 0 |     1
+K     |  1 |  0 | 0 | 0 | 1 | 0 |     2
+L     |  7 |  3 | 3 | 0 | 0 | 0 |    13
+M     |  3 |  1 | 1 | 0 | 0 | 0 |     5
+Total | 22 | 15 | 6 | 2 | 4 | 2 |    51
 
 By length:
-4 letters (17): cell, cite, epee, epic, exec, exit, lice, lite, peel, peep, pelt, pile, pipe, plie, tell, text, tile
-5 letters (14): celli, elect, elite, excel, exile, expel, petit, piece, pipet, pixel, pixie, telex, tepee, title
-6 letters (13): elicit, except, excite, expect, icicle, little, pellet, peptic, petite, teepee, tippet, tipple, tittle
-7 letters (3): electee, pipette, textile
-8 letters (4): eclectic, expellee, pellicle, teletext
+4 letters (22): bail, balk, ball, balm, bilk, bill, blab, blam, call, calm, clam, kill, lack, laic, lama, lamb, lick, lima, limb, mail, mall, mill
+5 letters (15): alack, alibi, black, cabal, calla, cilia, clack, claim, click, climb, iliac, labia, lilac, llama, malic
+6 letters (6): alkali, cabala, labial, laical, limbic, mammal
+7 letters (2): acclaim, bacilli
+8 letters (4): biblical, bilabial, callback, kickball
+9 letters (2): balalaika, blackball
 
 Alphabetical:
-cell      expel     pipet
-celli     expellee  pipette
-cite      icicle    pixel
-eclectic  lice      pixie
-elect     lite      plie
-electee   little    teepee
-elicit    peel      teletext
-elite     peep      telex
-epee      pellet    tell
-epic      pellicle  tepee
-excel     pelt      text
-except    peptic    textile
-excite    petit     tile
-exec      petite    tippet
-exile     piece     tipple
-exit      pile      title
-expect    pipe      tittle
+acclaim    blam      labial
+alack      cabal     lack
+alibi      cabala    laic
+alkali     call      laical
+bacilli    calla     lama
+bail       callback  lamb
+balalaika  calm      lick
+balk       cilia     lilac
+ball       clack     lima
+balm       claim     limb
+biblical   clam      limbic
+bilabial   click     llama
+bilk       climb     mail
+bill       iliac     malic
+blab       kickball  mall
+black      kill      mammal
+blackball  labia     mill
